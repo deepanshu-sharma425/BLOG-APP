@@ -14,8 +14,8 @@ const Bloglist = () => {
             <button onClick={()=>setmenu('Startup')} className={menu==="Startup"?"bg-black text-white py-1 px-4 rounded-sm":''}     >Startup</button>
             <button onClick={()=>setmenu('Lifestyle')} className={menu==="Lifestyle"?"bg-black text-white py-1 px-4 rounded-sm":''}>Lifestyle</button>
         </div>
-        <div className="flex flex-wrap justify-around gap-1 gap-y-10 mb-16 xl:mx-24">{filteredblog.map((item) => (
-            <Blogitem key={item.id} title={item.title} description={item.description} category={item.category} image={item.image}/>
+        <div className="flex flex-wrap justify-around gap-1 gap-y-10 mb-16 xl:mx-24">{filteredblog.map((item,index) => (
+            <Blogitem key={index} id={item.id} title={item.title} description={item.description} category={item.category} image={item.image}/>
         ))}</div>
     </div>
   )
